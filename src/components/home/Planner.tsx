@@ -82,7 +82,7 @@ export default function Planner() {
               Use the full form
             </Link>
             <a className="btn btn-wa" href={whatsappLink(undefined, parts.join(" "))} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Continue on WhatsApp
             </a>
           </div>

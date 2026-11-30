@@ -268,7 +268,7 @@ const SECTIONS: Section[] = [
             <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a>
           </li>
           <li>
-            <Icon name="chat" />
+            <Icon name="whatsapp" />
             <a href={whatsappLink(undefined, "Hello Trensleek, I have a question about my personal data.")} target="_blank" rel="noopener">
               WhatsApp
             </a>

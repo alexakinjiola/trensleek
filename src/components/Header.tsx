@@ -102,7 +102,7 @@ export default function Header() {
             rel="noopener"
             aria-label="Chat with us on WhatsApp (opens in a new tab)"
           >
-            <Icon name="chat" />
+            <Icon name="whatsapp" />
           </a>
           <Link className="btn btn-sm btn-light" href={enquiryLink()}>
             Make an Enquiry
@@ -146,7 +146,7 @@ export default function Header() {
           </nav>
           <div className="mnav-foot">
             <a className="btn btn-wa" href={whatsappLink()} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Chat with Us on WhatsApp
             </a>
             <Link className="btn btn-light" href={enquiryLink()} onClick={() => setOpen(false)}>

@@ -58,7 +58,7 @@ export default function Interactions() {
   return (
     <>
       <div className="read-progress" aria-hidden="true" style={{ transform: `scaleX(${progress})` }} />
-      <div className="fab-stack">
+      <aside className="fab-stack" aria-label="Quick actions">
         <button
           type="button"
           className={`fab fab-top${showTop ? " is-on" : ""}`}
@@ -85,7 +85,7 @@ export default function Interactions() {
             Chat with us
           </span>
         </a>
-      </div>
+      </aside>
     </>
   );
 }

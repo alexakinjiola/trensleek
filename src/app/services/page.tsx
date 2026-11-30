@@ -39,8 +39,11 @@ export default function ServicesPage() {
         card={{ tag: "Not sure where to start?", title: "Talk it through with our team", href: whatsappLink(), external: true, image: "consult-hero" }}
       />
 
-      <section className="sec" aria-label="All services">
+      <section className="sec" aria-labelledby="all-svc">
         <div className="wrap">
+          <h2 id="all-svc" className="sr-only">
+            All services
+          </h2>
           <div className="sgrid">
             {SERVICES.map((s, i) => (
               <div className={SLOTS[i]} key={s.slug}>
@@ -72,7 +75,7 @@ export default function ServicesPage() {
           </div>
           <div className="btns">
             <a className="btn btn-wa" href={whatsappLink()} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Chat with Us on WhatsApp
             </a>
             <Link className="btn btn-outline" href={enquiryLink()}>
