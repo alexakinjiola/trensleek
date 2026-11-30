@@ -1,6 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 import { BRAND_ICONS } from "@/lib/brandIcons";
 import { SOCIAL, whatsappLink } from "@/lib/site";
+import { MARK_ARROW, MARK_TILE, MARK_VIEWBOX, TAG, TAG_VIEWBOX, WORD, WORD_VIEWBOX } from "@/lib/logo";
 
 /* ---------- Responsive image: every photo ships as 800w + 1600w WebP ---------- */
 type ImgProps = {
@@ -72,23 +73,25 @@ export function SocialLinks({ variant = "light" }: { variant?: "light" | "dark" 
 /* ---------- Logo: a T drawn as a wing on its climb-out ---------- */
 export function LogoMark({ size = 44 }: { size?: number }) {
   return (
-    <svg className="mk" viewBox="0 0 48 48" width={size} height={size} aria-hidden="true" focusable="false">
-      <rect className="mk-bg" width="48" height="48" rx="14" />
-      <path className="mk-trail" d="M7 31.5c6.5-2.2 11.6-2.4 15.4-.6" fill="none" strokeWidth="1.6" strokeLinecap="round" />
-      <path className="mk-fg mk-bar" d="M12.6 19.6 32.6 14" fill="none" strokeWidth="4.6" strokeLinecap="round" />
-      <path className="mk-fg" d="M23.4 17.4 21.9 35.6" fill="none" strokeWidth="4.6" strokeLinecap="round" />
-      <path className="mk-dot" d="M37.7 8.3 41 11.6 37.7 14.9 34.4 11.6z" />
+    <svg className="mk" viewBox={MARK_VIEWBOX} height={size} width={(size * 714) / 669} aria-hidden="true" focusable="false">
+      <path className="mk-tile" d={MARK_TILE} />
+      <path className="mk-arrow" d={MARK_ARROW} fillRule="evenodd" />
     </svg>
   );
 }
 
+/** Horizontal lockup of the official logo: mark, wordmark and "Travels and Tour Ltd". */
 export function LogoInner() {
   return (
     <>
       <LogoMark />
       <span className="logo-tx">
-        <span className="logo-w">trensleek</span>
-        <span className="logo-s">Travels &amp; Tour</span>
+        <svg className="logo-word" viewBox={WORD_VIEWBOX} aria-hidden="true" focusable="false">
+          <path d={WORD} fillRule="evenodd" />
+        </svg>
+        <svg className="logo-tag" viewBox={TAG_VIEWBOX} aria-hidden="true" focusable="false">
+          <path d={TAG} fillRule="evenodd" />
+        </svg>
       </span>
     </>
   );

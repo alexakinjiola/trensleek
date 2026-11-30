@@ -84,7 +84,7 @@ export default function ContactPage() {
             <div>
               <p style={{ fontWeight: 700, fontSize: 19, letterSpacing: "-.02em" }}>Follow Trensleek</p>
               <p className="small muted" style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap", marginTop: 6 }}>
-                Connect with us on LinkedIn, Instagram, Facebook and WhatsApp.
+                Connect with us on Instagram, Facebook and WhatsApp.
               </p>
             </div>
             <SocialLinks variant="light" />

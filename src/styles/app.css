@@ -200,3 +200,23 @@ html,body{max-width:100%;overflow-x:hidden}
 @media (max-width:1280px){.qi{padding:8px 16px;gap:12px}.qi .ic{width:46px;height:46px}.qi strong{font-size:15px}}
 @media (max-width:1080px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.qi{padding:10px 18px}}
 @media (max-width:760px){.qgrid{grid-template-columns:1fr}.qi,.qi+.qi{padding:12px 10px}}
+
+/* ---------- Official Trensleek logo ---------- */
+.tk{--brand:#1A05A2}
+.logo .mk{height:44px;width:auto;aspect-ratio:714/669}
+.mk-tile{fill:var(--brand)}
+.mk-arrow{fill:#fff}
+/* On dark backgrounds the deep-blue tile disappears into navy, so the mark switches to its reversed form */
+.hdr-ov .mk-tile,.mnav .mk-tile,.on-dark .logo .mk-tile{fill:#fff}
+.hdr-ov .mk-arrow,.mnav .mk-arrow,.on-dark .logo .mk-arrow{fill:var(--brand)}
+.logo-tx{display:flex!important;flex-direction:column;align-items:center;gap:5px!important}
+.logo-word,.logo-tag{display:block;fill:currentColor}
+.logo-word{height:22px;width:auto;aspect-ratio:1744/285}
+.logo-tag{height:9.5px;width:auto;aspect-ratio:1016/87;opacity:.92}
+.ftr2 .logo{color:var(--ink)}
+.hdr-ov.is-scrolled .logo .mk{transform:scale(.9)}
+@media (max-width:760px){
+  .logo .mk{height:38px}
+  .logo-word{height:19px}
+  .logo-tag{height:8.5px}
+}
