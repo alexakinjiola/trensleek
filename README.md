@@ -106,6 +106,6 @@ These are marked on the site with "To confirm" / "Draft" tags:
 
 - Approval of the drafted service copy (Escort Services is now written as vehicle escorts and convoys)
 - Boluwatife Adeniyi's course of study
-- Official social media profile URLs (links currently open a platform search) in `src/lib/site.ts`
-- Official logo / brand colour values (the logo in the site is a concept)
+- A LinkedIn page (add it to `SOCIAL` in `src/lib/site.ts` once created)
+- Official brand colour values for the wider site palette (the logo itself is the official one)
 - Partner logos and confirmation of partnership status

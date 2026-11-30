@@ -41,12 +41,10 @@ export const SITE = {
  */
 export const ENQUIRY_ENDPOINT = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT || "https://formspree.io/f/mrpqdvee";
 
-// TODO(Trensleek): replace with official profile URLs once supplied.
-const Q = encodeURIComponent("Trensleek Travels");
+// Official social profiles. Add LinkedIn here (and its icon in brandIcons.ts) once the page exists.
 export const SOCIAL = [
-  { icon: "linkedin-in", label: "LinkedIn", href: `https://www.linkedin.com/search/results/all/?keywords=${Q}` },
-  { icon: "instagram", label: "Instagram", href: `https://www.instagram.com/explore/search/keyword/?q=${Q}` },
-  { icon: "facebook-f", label: "Facebook", href: `https://www.facebook.com/search/top?q=${Q}` },
+  { icon: "instagram", label: "Instagram", href: "https://www.instagram.com/trensleektravels/" },
+  { icon: "facebook-f", label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596641027505" },
 ] as const;
 
 export const NAV = [
