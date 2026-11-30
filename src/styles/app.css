@@ -220,3 +220,16 @@ html,body{max-width:100%;overflow-x:hidden}
   .logo-word{height:19px}
   .logo-tag{height:8.5px}
 }
+
+/* ---------- UI sweep fixes ---------- */
+/* WhatsApp brand glyph inside the Material icon slot */
+.ms-brand{display:inline-flex;align-items:center;justify-content:center;width:1em;height:1em;font-size:inherit}
+.ms-brand svg{width:.84em;height:.84em;display:block}
+/* Comfortable tap areas (WCAG 2.2 target size) without changing the visual rhythm */
+.crumbs a{display:inline-block;padding:12px 2px;margin:-12px -2px}
+.ftr2 ul:not(.socs) a{padding:6px 0;margin:-6px 0}
+.ftr2-bot a{display:inline-block;padding:12px 0;margin:-12px 0}
+/* Keep the floating WhatsApp / back-to-top buttons clear of the footer's last line */
+@media (max-width:1080px){.ftr2-bot{padding-right:84px}}
+/* On phones the decorative storm illustration left a tall empty area in the "Start planning" card */
+@media (max-width:760px){.ftr2-cta .ftr-anim{display:none}}

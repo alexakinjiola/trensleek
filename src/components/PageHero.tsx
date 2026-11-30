@@ -8,7 +8,7 @@ export type Crumb = { label: string; href?: string };
 export type QuickItem = { icon: string; label: string; value: string; href: string; external?: boolean };
 
 export const DEFAULT_QUICK: QuickItem[] = [
-  { icon: "chat", label: "WhatsApp", value: "Chat with us now", href: whatsappLink(), external: true },
+  { icon: "whatsapp", label: "WhatsApp", value: "Chat with us now", href: whatsappLink(), external: true },
   { icon: "call", label: "Call us", value: SITE.phoneDisplay, href: SITE.phoneHref },
   { icon: "mail", label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
   { icon: "location_on", label: "Offices", value: "Abuja, Lagos & Ogun", href: "/contact#offices" },
@@ -55,7 +55,7 @@ export function QuickBar({ items = DEFAULT_QUICK }: { items?: QuickItem[] }) {
       <section className="planner" aria-label="Quick contact">
         <div className="qgrid">
           {items.map((q) => (
-            <Anchor key={q.label} href={q.href} external={q.external} className={`qi${q.icon === "chat" ? " wa" : ""}`}>
+            <Anchor key={q.label} href={q.href} external={q.external} className={`qi${q.icon === "whatsapp" ? " wa" : ""}`}>
               <span className="ic">
                 <Icon name={q.icon} />
               </span>

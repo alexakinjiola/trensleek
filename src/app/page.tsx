@@ -155,9 +155,6 @@ export default function HomePage() {
                 What you can <em>expect</em> from us
               </h2>
             </div>
-            <p className="small muted" style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}>
-              <span className="tbc">Coming soon</span>Client testimonials will appear here once supplied.
-            </p>
           </div>
           <div className="vgrid">
             {VALUES.map((v) => (

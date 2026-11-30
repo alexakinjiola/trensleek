@@ -31,6 +31,19 @@ export function Img({ name, alt, className = "cover", sizes = "100vw", eager = f
 
 /* ---------- Google Material Symbols ---------- */
 export function Icon({ name, className = "", style }: { name: string; className?: string; style?: CSSProperties }) {
+  // WhatsApp has no Material Symbol: use its brand glyph so every WhatsApp action is instantly recognisable.
+  if (name === "whatsapp") {
+    const wa = BRAND_ICONS.whatsapp;
+    return (
+      <span className={`ms ms-brand ${className}`.trim()} aria-hidden="true" style={style}>
+        <svg viewBox={wa.vb} fill="currentColor" focusable="false">
+          {wa.d.map((d) => (
+            <path key={d.slice(0, 16)} d={d} />
+          ))}
+        </svg>
+      </span>
+    );
+  }
   return (
     <span className={`ms ${className}`.trim()} aria-hidden="true" style={style}>
       {name}

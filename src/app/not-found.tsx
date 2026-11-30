@@ -33,7 +33,7 @@ export default function NotFound() {
       quick={[
         { icon: "home", label: "Go to", value: "Home", href: "/" },
         { icon: "travel_explore", label: "Browse", value: "Our services", href: "/services" },
-        { icon: "chat", label: "WhatsApp", value: "Chat with us now", href: whatsappLink(), external: true },
+        { icon: "whatsapp", label: "WhatsApp", value: "Chat with us now", href: whatsappLink(), external: true },
         { icon: "mail", label: "Contact", value: "Get in touch", href: "/contact" },
       ]}
     />
