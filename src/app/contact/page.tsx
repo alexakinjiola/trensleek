@@ -26,7 +26,7 @@ export default function ContactPage() {
         actions={
           <>
             <a className="btn btn-wa" href={whatsappLink()} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Chat with Us on WhatsApp
             </a>
             <a className="btn btn-ghost" href="#enquire">
@@ -43,7 +43,7 @@ export default function ContactPage() {
         <div className="wrap copts">
           <div className="wa-card on-dark">
             <p className="opt-tag">Option A</p>
-            <Icon name="chat" style={{ fontSize: 44 }} />
+            <Icon name="whatsapp" style={{ fontSize: 44 }} />
             <h2 className="serif h3" style={{ fontSize: 38 }}>
               Chat on WhatsApp
             </h2>
@@ -51,7 +51,7 @@ export default function ContactPage() {
               Opens a conversation with our official number, {SITE.phoneDisplay}.
             </p>
             <a className="btn" href={whatsappLink()} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Chat with Us on WhatsApp
             </a>
             <p className="small" style={{ color: "rgba(255,255,255,.85)" }}>

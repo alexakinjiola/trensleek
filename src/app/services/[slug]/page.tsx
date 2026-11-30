@@ -54,7 +54,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         actions={
           <>
             <a className="btn btn-wa" href={whatsappLink(s.name)} target="_blank" rel="noopener">
-              <Icon name="chat" />
+              <Icon name="whatsapp" />
               Chat with Us on WhatsApp
             </a>
             <Link className="btn btn-ghost" href={enquiryLink(s.name)}>
@@ -65,7 +65,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         }
         crumbs={[{ label: "Services", href: "/services" }, { label: s.name }]}
         quick={[
-          { icon: "chat", label: "WhatsApp", value: `Ask about ${s.short}`, href: whatsappLink(s.name), external: true },
+          { icon: "whatsapp", label: "WhatsApp", value: `Ask about ${s.short}`, href: whatsappLink(s.name), external: true },
           { icon: "call", label: "Call us", value: SITE.phoneDisplay, href: SITE.phoneHref },
           { icon: "mail", label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
           { icon: "edit_note", label: "Enquiry form", value: "Send us the details", href: enquiryLink(s.name) },

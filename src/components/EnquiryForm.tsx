@@ -37,7 +37,7 @@ function check(field: Field, raw: string): string {
 const CONTACT_METHODS = [
   { value: "Email", icon: "mail" },
   { value: "Phone call", icon: "call" },
-  { value: "WhatsApp", icon: "chat" },
+  { value: "WhatsApp", icon: "whatsapp" },
 ] as const;
 
 export default function EnquiryForm() {
