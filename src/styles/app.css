@@ -235,3 +235,5 @@ html,body{max-width:100%;overflow-x:hidden}
 /* On phones the decorative storm illustration left a tall empty area in the "Start planning" card */
 @media (max-width:760px){.ftr2-cta .ftr-anim{display:none}}
 .qi .ms-brand{font-size:25px}
+/* Footer: social icons sit right after "Follow us" instead of being pushed to the far edge */
+.ftr-soc{justify-content:flex-start!important;gap:14px 22px!important}
