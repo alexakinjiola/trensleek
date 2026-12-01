@@ -103,7 +103,7 @@ export function LogoInner() {
           <path d={WORD} fillRule="evenodd" />
         </svg>
         <svg className="logo-tag" viewBox={TAG_VIEWBOX} aria-hidden="true" focusable="false">
-          <path d={TAG} fillRule="evenodd" />
+          <path d={TAG} fillRule="evenodd" stroke="currentColor" strokeWidth={6} strokeLinejoin="round" />
         </svg>
       </span>
     </>
