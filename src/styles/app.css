@@ -212,13 +212,13 @@ html,body{max-width:100%;overflow-x:hidden}
 .logo-tx{display:flex!important;flex-direction:column;align-items:center;gap:5px!important}
 .logo-word,.logo-tag{display:block;fill:currentColor}
 .logo-word{height:22px;width:auto;aspect-ratio:1744/285}
-.logo-tag{height:9.5px;width:auto;aspect-ratio:1016/87;opacity:.92}
+.logo-tag{height:11.5px;width:auto;aspect-ratio:1022/93}
 .ftr2 .logo{color:var(--ink)}
 .hdr-ov.is-scrolled .logo .mk{transform:scale(.9)}
 @media (max-width:760px){
   .logo .mk{height:38px}
   .logo-word{height:19px}
-  .logo-tag{height:8.5px}
+  .logo-tag{height:10px}
 }
 
 /* ---------- UI sweep fixes ---------- */
@@ -235,3 +235,5 @@ html,body{max-width:100%;overflow-x:hidden}
 /* On phones the decorative storm illustration left a tall empty area in the "Start planning" card */
 @media (max-width:760px){.ftr2-cta .ftr-anim{display:none}}
 .qi .ms-brand{font-size:25px}
+/* Footer: social icons sit right after "Follow us" instead of being pushed to the far edge */
+.ftr-soc{justify-content:flex-start!important;gap:14px 22px!important}
