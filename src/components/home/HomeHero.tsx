@@ -104,7 +104,7 @@ export default function HomeHero() {
 
       <button type="button" className="hs-motion" onClick={() => setUserPaused(!paused)}>
         <Icon name={paused ? "play_arrow" : "pause"} style={{ fontSize: 18 }} />
-        {paused ? "Play motion" : "Pause motion"}
+        <span className="hs-motion-t">{paused ? "Play motion" : "Pause motion"}</span>
       </button>
 
       <Link className="hs-card" href={cur.href}>

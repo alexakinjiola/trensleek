@@ -237,3 +237,13 @@ html,body{max-width:100%;overflow-x:hidden}
 .qi .ms-brand{font-size:25px}
 /* Footer: social icons sit right after "Follow us" instead of being pushed to the far edge */
 .ftr-soc{justify-content:flex-start!important;gap:14px 22px!important}
+
+/* ---------- Phone hero fixes ---------- */
+@media (max-width:760px){
+  /* Pin hero text below the fixed header instead of centring it, so it can never slide up under the logo */
+  .hero2 .hs-in{justify-content:flex-start!important}
+  .hero2:not(.inner):not(.svc) .hs-in{padding-top:124px!important}
+  /* Slideshow pause control: a round icon button on phones, matching the 01/02/03 buttons (label kept for screen readers) */
+  .hero2:not(.inner) .hs-motion{width:40px;min-width:40px;height:40px;min-height:40px;padding:0;justify-content:center;gap:0}
+  .hero2:not(.inner) .hs-motion-t{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+}
